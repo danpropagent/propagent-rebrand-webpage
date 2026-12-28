@@ -128,7 +128,7 @@ export const buyerGuide = {
     ['How much does Propagent’s AEC proposal software cost?', pricingAnswer],
     ['Can Propagent export to Adobe InDesign?', `Yes. Propagent supports IDML for Adobe InDesign. Its full output formats are ${outputFormats}.`],
   ],
-  cta: ['See the difference on your next pursuit', 'Bring an RFP, RFQ, SOQ, or SF 330 pursuit to a Propagent demonstration.', '/60min-meeting', 'Book a Propagent demo'],
+  cta: ['See the difference on your next pursuit', 'Bring an RFP, RFQ, SOQ, or SF 330 pursuit to a Propagent demonstration.', '/30min-meeting', 'Book a Propagent demo'],
   related: ['ai-proposal-management-aec', 'aec-operational-memory', 'rfp-compliance-matrix', 'security'],
 };
 

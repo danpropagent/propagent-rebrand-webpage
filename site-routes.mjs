@@ -7,10 +7,12 @@ export const marketingFiles = [
   'briefing.html',
   'logo.svg',
   'og-image-geo-20260814.png',
+  'og-image-20261228.png',
+  'pursuit-week.js',
   'reveal.js',
 ];
 
-export const marketingDirectories = ['logos'];
+export const marketingDirectories = ['hero-demo', 'logos'];
 
 export const staticFiles = ['404.html', 'robots.txt'];
 

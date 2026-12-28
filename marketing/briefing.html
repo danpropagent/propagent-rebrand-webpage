@@ -374,7 +374,7 @@
     }},
       h('span', { class:'pa-pulse-dot', style:{ width:'6px', height:'6px', borderRadius:'50%', background:'#8B5CF6' }}),
       h('span', { class:'pa-mono', style:{ fontSize:'10px', letterSpacing:'0.22em', color:'#C4B5FD', textTransform:'uppercase' },
-        text:'New RFP · Surfaced 04:12 ET · Analysis cleared 04:38 ET' })
+        text:'Feasibility · New RFP surfaced 04:12 ET · Graded 04:38 ET' })
     );
 
     const headlineWrap = h('div', { style:{ marginBottom:'18px' }},
@@ -545,7 +545,7 @@
   function buildDraft() {
     const headLabel = h('div', { class:'pa-mono', style:{
       fontSize:'11px', color:'#8B5CF6', letterSpacing:'0.18em', textTransform:'uppercase', marginBottom:'18px', opacity:0
-    }, text:'Response Draft · v0.1 · 247 pages · 4 volumes' });
+    }, text:'Production · Response draft v0.1 · 247 pages · 4 volumes' });
     const headTitle = h('div', { style:{
       fontSize:'60px', fontWeight:600, letterSpacing:'-0.025em', color:'#fff', marginBottom:'32px', lineHeight:1.05, opacity:0
     }},
@@ -667,7 +667,7 @@
   function buildSmes() {
     const headLabel = h('div', { class:'pa-mono', style:{
       fontSize:'11px', color:'#8B5CF6', letterSpacing:'0.18em', textTransform:'uppercase', marginBottom:'18px', opacity:0
-    }, text:'17 open questions · 9 SMEs · 4 channels' });
+    }, text:'Production · 17 open questions · 9 SMEs · 4 channels' });
     const headTitle = h('div', { style:{
       fontSize:'60px', fontWeight:600, letterSpacing:'-0.025em', color:'#fff', marginBottom:'30px', lineHeight:1.05, opacity:0
     }},
@@ -751,11 +751,9 @@
 
   /* ─── Scene 5: CTA ────────────────────────────────────────────────── */
   const CTA_PILLARS = [
-    { k:'Scout',      v:'Surfaces qualified RFPs before they hit typical channels.' },
-    { k:'Qualify',    v:'Scores every opportunity against your strategy, capacity, and win history.' },
-    { k:'Shape',      v:'Turns prior work, firm knowledge, and win themes into stronger responses.' },
-    { k:'Coordinate', v:'Brings the right questions to the right people, on the right surface.' },
-    { k:'Learn',      v:'Every response improves the next one.' },
+    { k:'Feasibility', v:'Grade, go/no-go and scope every RFP before the team commits.' },
+    { k:'Production',  v:'Sections, content and roles built in parallel, with Confidence Routing to the right experts.' },
+    { k:'Polish',      v:'Score every draft, keep versions visible, and get sign-off before 4:59 on Friday.' },
   ];
 
   function buildCta() {
@@ -763,14 +761,14 @@
       fontSize:'78px', fontWeight:600, letterSpacing:'-0.03em', color:'#fff', marginBottom:'22px',
       textAlign:'center', lineHeight:1.02, opacity:0,
     }},
-      'The proposal system',
+      'AEC proposal management',
       h('br'),
-      h('span', { class:'pa-grad-text', text:'that never sleeps.' })
+      h('span', { class:'pa-grad-text', text:'built for quality.' })
     );
     const sub = h('div', { style:{
       fontSize:'19px', color:'#9CA3AF', marginBottom:'42px', letterSpacing:'-0.005em',
       maxWidth:'880px', textAlign:'center', lineHeight:1.5, opacity:0,
-    }, text: 'From bid discovery to final submission, Propagent turns firm knowledge into a working system that helps teams make better decisions, shape stronger responses, and deliver compliant, winning submissions.' });
+    }, text: 'Propagent is the AEC proposal management platform that ensures quality at every stage of a pursuit, from feasibility to final sign-off.' });
 
     const pillarRefs = CTA_PILLARS.map((p, i) => {
       const card = h('div', { style:{
@@ -786,8 +784,8 @@
       return { card };
     });
     const grid = h('div', { style:{
-      display:'grid', gridTemplateColumns:'repeat(5, 1fr)', gap:'12px',
-      maxWidth:'1200px', width:'100%', marginBottom:'38px'
+      display:'grid', gridTemplateColumns:'repeat(3, 1fr)', gap:'14px',
+      maxWidth:'1000px', width:'100%', marginBottom:'38px'
     }}, pillarRefs.map(p => p.card));
 
     const footer = h('div', { class:'pa-mono', style:{
