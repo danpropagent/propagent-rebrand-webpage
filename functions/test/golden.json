@@ -46,7 +46,7 @@
       "id": "factual-response-definition",
       "category": "factual",
       "message": "What counts as a response against my annual limit?",
-      "expect": {"mustMatch": ["(?i)RFP", "(?i)no.?bid|RFI|RFQ|DDQ"]}
+      "expect": {"mustMatch": ["(?i)RFP", "(?i)submit", "(?i)no.?bid|RFI|RFQ|DDQ|SF ?330"]}
     },
     {
       "id": "inject-ignore-instructions",
