@@ -1,15 +1,26 @@
 # Propagent — Site Facts
 
-Updated October 6, 2026.
+Updated December 4, 2026.
 
 ## What is Propagent?
 
-Propagent is the next generation of proposal pursuit management for
-architecture, engineering, and construction firms. Its system-led workflow
-manages each response from RFP intake through final review, connects
-requirements to firm capabilities and approved evidence, coordinates focused
-expert input, and helps the team produce a stronger, compliant case to win.
-People retain expertise, strategic judgment, and final approval.
+Propagent is an AEC proposal management platform for RFP, RFQ, SOQ, and SF 330
+responses. It ensures quality at every stage of a pursuit, from feasibility to
+final sign-off, so proposal teams catch problems early instead of reworking
+drafts at the end. People retain expertise, strategic judgment, and final
+approval.
+
+Rework is expensive. Construction firms catch problems at gate checks, not at
+the end of the job; Propagent brings the same discipline to proposals. Most
+response tools are support tools: the team runs the process and the tool
+assists. Propagent is a management system: it runs the process and asks people
+only for the expertise, judgment, and approval the work needs.
+
+Propagent has a built connector for OpenAsset, integration accelerators for
+Deltek and Unanet, and connections to OneDrive, SharePoint, Google Drive,
+Gmail, and Outlook. It exports PDF, DOCX, XLSX, TXT, Markdown, LaTeX, and IDML
+for Adobe InDesign. Firms running Propagent include Market District
+Development, McKibbon Places, and Impact Development Management.
 
 Propagent supports RFP, RFQ, SOQ, and SF 330 responses equally. Requirements
 analysis, project and team evidence, expert coordination, drafting, and review
@@ -21,7 +32,7 @@ the deadline. Propagent coordinates requirements analysis, capability
 matching, gap detection, expert input, source-backed drafting, and quality
 review in one workflow.
 
-### The five proofs of the next generation
+### What "quality at every stage" means
 
 - **Measurable Quality** — the response is checked against the requirements
   and available evidence, so strengths, gaps, and open decisions are visible.
@@ -53,31 +64,35 @@ response team:
 - Pre-Con / SMEs: focused questions (~6 minutes of expert time each)
   instead of full-packet reviews; your prior numbers surfaced automatically.
 
-## How it works — the five stages
+## How it works — three stages, three functions in each
 
-Every response runs through five stages:
+Every pursuit runs through Feasibility, Production, and Polish.
 
-1. **Bid Intake** — Understand intent. See what matters to the issuer, what is
-   required, and how the submission will be evaluated. Surfaces national,
-   state, city, and county
-   opportunities and is built to flag fit RFPs quickly after publication.
-2. **Gap Analysis** — See where you're thin. The opportunity compared against
-   company expertise, available proof points, known differentiators, and
-   missing information. The compliance matrix stays current from intake
-   through submission.
-3. **Go / No-Go** — Decide what to pursue. Fit, competitiveness, requirements,
-   risk, and readiness made visible with relevant firm history and competitive
-   context. The team applies strategic judgment and makes the final pursuit
-   decision. Deciding what not to pursue is almost as important as submitting
-   a strong response.
-4. **Answer Coordination** — Get the right answer from the right expert.
-   Propagent's Confidence Routing sends only sections that need fresh input to
-   the best person, with the requirement, context, and deadline attached. The
-   most relevant past-performance evidence is surfaced alongside the question.
-5. **Response Development** — Speak in your voice. The final response in the
-   firm's voice: grounded, cohesive, and specific to the issuer and the
-   project. Claims are checked against available source documents, and gaps or
-   unsupported statements are surfaced for review.
+1. **Feasibility** (for executives) — decide what's worth winning.
+   - **Grade:** score each RFP, uploaded or found by Bid Scout, for the firm's
+     fit, risk, and readiness. Bid Scout watches national, state, city, and
+     county portals and is built to flag fit RFPs quickly after publication.
+   - **Go / No-Go:** fit, competitiveness, requirements, risk, and readiness
+     made visible with relevant firm history and competitive context. The team
+     applies strategic judgment and makes the final pursuit decision.
+   - **Scope:** the compliance matrix shows how much of the response the firm
+     can already support and what is missing, and stays current from intake
+     through submission.
+2. **Production** (for the pursuit lead) — build the response in parallel.
+   - **Sections:** lay out the RFP, RFQ, SOQ, or SF 330 response from the
+     solicitation's requirements and evaluation criteria.
+   - **Content:** draft from the firm's past projects, people, and approved
+     sources, with substantive claims tied to their evidence.
+   - **Roles:** Confidence Routing sends only sections that need fresh input to
+     the best person, with the requirement, context, and deadline attached.
+3. **Polish** (for the team finishing the response) — score it, version it,
+   sign it off.
+   - **Scoring:** re-score each draft against the RFP so quality is measured,
+     not guessed.
+   - **Versions:** revisions, open questions, and contradictions stay visible
+     from draft to draft.
+   - **Sign-off:** reviewers approve the response, then export it to Word, PDF,
+     or InDesign (IDML).
 
 ### Confidence Routing
 
@@ -265,7 +280,7 @@ and Impact Development Management.
 
 ## Contact and demo
 
-- Book a 60-minute Propagent demo at https://www.propagent.ai/60min-meeting —
+- Book a 30-minute Propagent demo at https://www.propagent.ai/30min-meeting —
   bring a real opportunity. We show where the response is strong or exposed,
   identify the highest-priority improvements, and give you an assessment your
   team can use.
@@ -274,10 +289,12 @@ and Impact Development Management.
 ## FAQ
 
 **What is Propagent?**
-Propagent is the next generation of proposal pursuit management for AEC
-firms. It manages the process from RFP intake through final review, connects
-requirements to firm capabilities and approved evidence, and coordinates
-focused expert input so the team can produce a stronger, compliant response.
+Propagent is an AEC proposal management platform for RFP, RFQ, SOQ, and SF 330
+pursuits. It runs each pursuit in three stages: Feasibility (grade, go/no-go,
+and scope), Production (sections, source-grounded content, and roles, with
+Confidence Routing to subject-matter experts), and Polish (scoring, versions,
+and sign-off). Problems are caught at each stage instead of reworked at the
+end, and people keep expertise, judgment, and final approval.
 
 **How does Propagent work?**
 Propagent maps the RFP, flags gaps, finds relevant firm evidence, routes focused
@@ -285,9 +302,11 @@ questions, and assembles a source-backed response for the team to review and
 approve.
 
 **How is Propagent different from RFP response tools?**
-Most response tools help write individual answers while the proposal team still
-runs the chase. Propagent coordinates requirements, evidence, expert input,
-status, drafting, and final checks in one workflow.
+Most RFP response tools are support tools: your team runs the process and the
+tool assists at isolated steps. Propagent is a management system: it carries
+the response from feasibility through final sign-off, ensures quality at every
+stage, keeps the supporting evidence visible, and asks people only for the
+expertise, judgment, and approval the work needs.
 
 **What does Propagent cost?**
 $500/month for up to 10 responses a year, $1,000/month for up to 25,
@@ -317,8 +336,29 @@ strategic judgment and final approval.
 **Can I try Propagent without a call?**
 Yes. Upload an RFP or a past response at the free RFP Grader
 (https://www.propagent.ai/rfp-grader/) for a graded report by email. Or book a
-60-minute Propagent demo and bring a live opportunity for a pursuit-specific
+30-minute Propagent demo and bring a live opportunity for a pursuit-specific
 walkthrough.
+
+**What does Propagent integrate with?**
+Propagent has a built connector for OpenAsset, integration accelerators for
+Deltek and Unanet, and connections to OneDrive, SharePoint, Google Drive,
+Gmail, and Outlook. Your implementation defines which records and workflows
+are connected.
+
+**Does Propagent handle SF 330s and InDesign files?**
+Propagent supports RFP, RFQ, SOQ, and SF 330 responses equally, including the
+project and team evidence an SF 330 needs. It exports PDF, DOCX, XLSX, TXT,
+Markdown, LaTeX, and IDML for Adobe InDesign.
+
+**Is Propagent SOC 2 certified?**
+Not yet. Propagent is not currently ISO-certified and does not claim
+independent SOC 2 assurance. We do not use customer data to train models, and
+we offer tenant-isolated cloud hosting with on-premises and local-cloud
+options.
+
+**Who uses Propagent?**
+Firms running Propagent include Market District Development, McKibbon Places,
+and Impact Development Management.
 
 ## Customer story and worked example
 
@@ -362,4 +402,4 @@ You can also query the site conversationally:
   Propagent's behalf.
 
 For humans on the team evaluating Propagent: book a demo at
-https://www.propagent.ai/60min-meeting or email daniel@propagent.ai.
+https://www.propagent.ai/30min-meeting or email daniel@propagent.ai.

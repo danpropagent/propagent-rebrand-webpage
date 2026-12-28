@@ -249,7 +249,7 @@ export const roundupPage = {
         ['Built for every role on the response', 'Executives decide what to pursue, marketing and proposal teams run the response, business development shapes the strategy and subject-matter experts answer only the questions that need them.'],
         ['Pricing you can see before a demo', 'Plans start at $500/month for up to 10 annual responses, with the full workflow in every tier and pricing based on response volume rather than seats.'],
       ],
-      links: [['#tool-propagent', 'See the Propagent summary'], ['/60min-meeting', 'Book a Propagent demo']],
+      links: [['#tool-propagent', 'See the Propagent summary'], ['/30min-meeting', 'Book a Propagent demo']],
     },
     {
       id: 'categories', eyebrow: 'Categories', title: 'Proposal automation, proposal management and pursuit intelligence',
@@ -323,6 +323,6 @@ export const roundupPage = {
     ['Do AEC firms need AEC-specific proposal software?', 'General RFP tools work well for repeatable questionnaires answered from an approved library. AEC qualifications responses depend on selecting the right projects, substantiating personnel roles and completing forms such as the SF 330, so test any shortlisted tool on a real qualifications package.'],
     ['Which AEC proposal tools publish their pricing?', 'Of the products compared here, Propagent publishes monthly prices by annual response volume, Workorb publishes per-user plans and Responsive publishes a starting price. Kantiv, OpenAsset, Flowcase, QorusDocs, Unanet, Deltek and Loopio provide pricing on request.'],
   ],
-  cta: ['See Propagent on a live pursuit.', 'Bring an RFP, RFQ, SOQ or SF 330 package and see requirements, evidence, expert input, drafting and review connected in one workflow.', '/60min-meeting', 'Book a Propagent demo'],
+  cta: ['See Propagent on a live pursuit.', 'Bring an RFP, RFQ, SOQ or SF 330 package and see requirements, evidence, expert input, drafting and review connected in one workflow.', '/30min-meeting', 'Book a Propagent demo'],
   related: ['aec-proposal-software-guide', 'propagent-vs-kantiv', 'propagent-vs-loopio', 'ai-proposal-management-aec'],
 };

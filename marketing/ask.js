@@ -39,7 +39,10 @@
   launcher.setAttribute("aria-haspopup", "dialog");
   launcher.setAttribute("aria-expanded", "false");
   launcher.appendChild(el("span", "ask-dot"));
-  launcher.appendChild(el("span", null, "Ask Propagent"));
+  launcher.setAttribute("aria-label", "Ask Propagent");
+  var launcherLabel = el("span", "ask-label", "Ask");
+  launcherLabel.appendChild(el("span", "ask-label-long", " Propagent"));
+  launcher.appendChild(launcherLabel);
 
   var panel = el("div", "ask-panel");
   panel.setAttribute("role", "dialog");
@@ -157,7 +160,7 @@
         var capacity = "We're at capacity right now — email " +
           "daniel@propagent.ai or book a Propagent demo below.";
         addMsg("assistant", capacity);
-        addCta({type: "demo", label: "Book a Propagent demo", url: "/60min-meeting"});
+        addCta({type: "demo", label: "Book a Propagent demo", url: "/30min-meeting"});
         return null;
       }
       if (!res.ok) throw new Error("HTTP " + res.status);

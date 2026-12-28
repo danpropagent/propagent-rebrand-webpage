@@ -1,13 +1,20 @@
 # Propagent
 
-> Propagent is the next generation of proposal pursuit management for AEC (architecture, engineering, and construction) firms. Its system-led workflow manages each response from RFP intake through final review, connects requirements to firm capabilities and approved evidence, coordinates focused expert input, and helps the team produce a stronger, compliant case to win while people retain strategic judgment and final approval.
+> Propagent is an AEC (architecture, engineering, and construction) proposal management platform for RFP, RFQ, SOQ, and SF 330 responses. It ensures quality at every stage of a pursuit, across three stages: Feasibility (grade, go/no-go, scope), Production (sections, source-grounded content, and roles, with Confidence Routing to subject-matter experts), and Polish (scoring, versions, sign-off). People retain strategic judgment and final approval.
+
+Propagent has a built OpenAsset connector, integration accelerators for Deltek and Unanet, and connections to OneDrive, SharePoint, Google Drive, Gmail, and Outlook. It exports PDF, DOCX, XLSX, TXT, Markdown, LaTeX, and IDML for Adobe InDesign. Firms running Propagent include Market District Development, McKibbon Places, and Impact Development Management. Propagent offers tenant-isolated cloud hosting with on-premises and local-cloud options, does not train models on customer data, and does not currently claim SOC 2 assurance or ISO certification.
 
 Pricing starts at $500/month (up to 10 responses a year); tiers are based on annual response volume, not seat counts. Full plans: https://www.propagent.ai/pricing/. AI agents are welcome on this site—it is fully static, server-rendered HTML with schema.org JSON-LD, and exposes a conversational endpoint at POST /api/ask.
 
 ## Docs
 
 - [Full site facts](https://www.propagent.ai/llms-full.txt): the complete machine-readable Propagent reference—product, workflow, source-backed review, pricing, FAQ, and the /api/ask contract for agents
-- [Homepage](https://www.propagent.ai/): product overview, workflow, pricing, and demo booking
+- [Homepage](https://www.propagent.ai/): product overview, the Feasibility, Production, Polish workflow, pricing, and demo booking
+- [Pricing](https://www.propagent.ai/pricing/): every plan, what counts as a response, and pricing FAQs
+- [Security](https://www.propagent.ai/security/): data handling, deployment options, and certification status
+- [RFP compliance matrix](https://www.propagent.ai/rfp-compliance-matrix/): how the matrix works, with a downloadable example workbook
+- [AEC go/no-go scoring](https://www.propagent.ai/aec-go-no-go-scoring/): how pursuit decisions are scored
+- [Customer story](https://www.propagent.ai/customer-stories/aec-design-build-proposal/): municipal design-build pursuit, first draft in 30 minutes instead of five days, shortlisted
 
 ## Tools
 
@@ -16,5 +23,5 @@ Pricing starts at $500/month (up to 10 responses a year); tiers are based on ann
 
 ## Contact
 
-- [Book a Propagent demo](https://www.propagent.ai/60min-meeting): bring a real opportunity for a pursuit-specific walkthrough
+- [Book a Propagent demo](https://www.propagent.ai/30min-meeting): bring a real opportunity for a pursuit-specific walkthrough
 - [Contact Propagent](mailto:daniel@propagent.ai): daniel@propagent.ai

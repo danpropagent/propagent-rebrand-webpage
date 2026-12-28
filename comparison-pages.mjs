@@ -164,7 +164,7 @@ const loopioTable = {
 const common = {
   template: 'comparison', datePublished: '2026-11-06',
   dateModified: comparisonReviewDate,
-  cta: ['Put Propagent to work on your next pursuit.', 'Bring an RFP, RFQ, SOQ or SF 330 package. See your firm’s knowledge, expert input and response work connected—from the first requirement to final review.', '/60min-meeting', 'See Propagent on your pursuit'],
+  cta: ['Put Propagent to work on your next pursuit.', 'Bring an RFP, RFQ, SOQ or SF 330 package. See your firm’s knowledge, expert input and response work connected—from the first requirement to final review.', '/30min-meeting', 'See Propagent on your pursuit'],
 };
 
 export const comparisonPages = [

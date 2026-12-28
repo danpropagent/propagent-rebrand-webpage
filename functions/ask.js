@@ -47,8 +47,8 @@ try {
 }
 
 const SYSTEM_INSTRUCTION = CORPUS && `You are "Ask Propagent", the website concierge for Propagent (propagent.ai).
-Propagent is the next generation of proposal and response management for AEC
-(architecture, engineering, and construction) firms. You answer visitor
+Propagent is the AEC proposal management platform for architecture,
+engineering, and construction firms. You answer visitor
 questions using ONLY the facts provided below.
 
 == TRUST BOUNDARY ==
@@ -121,7 +121,7 @@ const RESPONSE_SCHEMA = {
 
 // CTA targets are server-owned; the model only ever picks an enum value.
 const CTA_MAP = {
-  demo: {type: "demo", label: "Book a Propagent demo", url: "/60min-meeting"},
+  demo: {type: "demo", label: "Book a Propagent demo", url: "/30min-meeting"},
   grader: {type: "grader", label: "Try the free RFP Grader", url: "/rfp-grader/"},
   email: {type: "email", label: "Contact Propagent", url: "mailto:daniel@propagent.ai"},
 };

@@ -271,7 +271,7 @@ const pricingPage = {
   h1: 'Pricing based on response volume, not seats.',
   description: 'Propagent pricing for AEC firms: $500/month for up to 10 annual responses, $1,000 for 25, $2,000 for 50, $5,000 for 200, and custom Enterprise plans. Every plan includes the full proposal workflow.',
   answer: pricingAnswer,
-  heroPrimary: ['Book a Propagent demo', '/60min-meeting'],
+  heroPrimary: ['Book a Propagent demo', '/30min-meeting'],
   answerSecondary: ['Compare AEC proposal software', '/best-aec-proposal-software/'],
   highlights: [
     ['From $500/month', 'Starter covers up to 10 responses a year, for small firms and firms that bid selectively.'],
@@ -331,7 +331,7 @@ const pricingPage = {
     ['What happens if we go over our plan’s response count?', overagePolicy],
     ['Do higher plans unlock more features?', 'No. Every plan includes the full workflow. Higher plans cover more responses, and larger-volume clients receive more hands-on time from our team.'],
   ],
-  cta: ['Find the right plan for your volume', 'Bring a recent RFP and your annual response count. We will walk through the workflow on your own pursuit.', '/60min-meeting', 'Book a Propagent demo'],
+  cta: ['Find the right plan for your volume', 'Bring a recent RFP and your annual response count. We will walk through the workflow on your own pursuit.', '/30min-meeting', 'Book a Propagent demo'],
   related: ['best-aec-proposal-software', 'aec-proposal-software-guide', 'security'],
 };
 
@@ -417,7 +417,7 @@ const pages = [
       ['Does Propagent replace the proposal team?', 'No. Propagent carries requirements analysis, coordination, content maturity, and quality checks while people contribute expertise, set strategy, resolve exceptions, and approve the response.'],
       ['Can I evaluate Propagent with a real RFP?', 'Yes. Use the free RFP Grader for an initial read or book a Propagent demo and bring a live opportunity.'],
     ],
-    cta: ['See Propagent on a real pursuit', 'Bring an RFP. We will show how the requirements, gaps, evidence, expert input, and review connect.', '/60min-meeting', 'Book a Propagent demo'],
+    cta: ['See Propagent on a real pursuit', 'Bring an RFP. We will show how the requirements, gaps, evidence, expert input, and review connect.', '/30min-meeting', 'Book a Propagent demo'],
     related: ['about', 'ai-proposal-management-aec', 'security'],
   },
   {
@@ -481,7 +481,7 @@ const pages = [
       ['How is Propagent different from a proposal writing tool?', 'Writing is one step. Propagent manages the connected response process: requirements, evidence, planning, expert coordination, content maturity, review, and reusable institutional knowledge.'],
       ['Where can I learn more?', 'Explore the resource library, use the free RFP Grader, or book a Propagent demo with a real opportunity.'],
     ],
-    cta: ['Bring us the work, not a hypothetical', 'Use a real opportunity to see how Propagent connects the RFP, the firm’s proof, focused expert input, and final review.', '/60min-meeting', 'Book a Propagent demo'],
+    cta: ['Bring us the work, not a hypothetical', 'Use a real opportunity to see how Propagent connects the RFP, the firm’s proof, focused expert input, and final review.', '/30min-meeting', 'Book a Propagent demo'],
     related: ['press', 'ai-proposal-management-aec', 'resources'],
   },
   {
@@ -619,7 +619,7 @@ const pages = [
       ['Does Propagent connect to our existing systems?', connectionAnswer],
       ['Can Propagent run on-premises or in a local cloud?', deploymentOptions],
     ],
-    cta: ['See the full pursuit workflow', 'Bring an RFP, RFQ, SOQ, or SF 330 pursuit and see how Propagent connects requirements, evidence, expert input, drafting, and review.', '/60min-meeting', 'Book a Propagent demo'],
+    cta: ['See the full pursuit workflow', 'Bring an RFP, RFQ, SOQ, or SF 330 pursuit and see how Propagent connects requirements, evidence, expert input, drafting, and review.', '/30min-meeting', 'Book a Propagent demo'],
     related: ['aec-operational-memory', 'rfp-compliance-matrix', 'source-grounded-proposal-drafting'],
   },
   {
@@ -679,7 +679,7 @@ const pages = [
       ['Does Propagent learn from one firm’s data to help another firm?', 'No. Each firm’s operational memory remains private to that firm. Propagent does not pool one customer’s proposal knowledge with another customer.'],
       ['Does old content get reused without review?', 'No. People confirm relevance, resolve stale or sensitive information, and approve what belongs in the current response.'],
     ],
-    cta: ['Put your firm’s knowledge to work', 'See how a live RFP connects to the proof, decisions, and people already inside your firm.', '/60min-meeting', 'Review a real pursuit'],
+    cta: ['Put your firm’s knowledge to work', 'See how a live RFP connects to the proof, decisions, and people already inside your firm.', '/30min-meeting', 'Review a real pursuit'],
     related: ['ai-proposal-management-aec', 'sme-coordination', 'source-grounded-proposal-drafting'],
   },
   {
@@ -733,7 +733,7 @@ const pages = [
       ['Which factors matter in an AEC go/no-go process?', 'Common factors include strategic and client fit, project relevance, firm proof, team availability, requirements, contract risk, competitive context when verified, response cost, and the quality of the available evidence.'],
       ['Who makes the final decision?', 'The designated firm leader or pursuit owner. Propagent frames and records the decision without removing executive judgment.'],
     ],
-    cta: ['Put a real opportunity through the decision', 'Bring an RFP and see how requirements, evidence, risk, readiness, and judgment come together.', '/60min-meeting', 'See it in a demo'],
+    cta: ['Put a real opportunity through the decision', 'Bring an RFP and see how requirements, evidence, risk, readiness, and judgment come together.', '/30min-meeting', 'See it in a demo'],
     related: ['rfp-compliance-matrix', 'aec-operational-memory', 'ai-proposal-management-aec'],
   },
   {
@@ -855,7 +855,7 @@ const pages = [
       ['Does the system decide which expert answer is final?', 'No. Experts provide knowledge and proposal owners control positioning, exception handling, and final approval.'],
       ['Does Propagent preserve approved SME knowledge?', 'Yes. Approved expert input stays connected to its source so your team can reuse it on later pursuits within the same firm.'],
     ],
-    cta: ['Bring the response that keeps stalling', 'See how missing knowledge becomes focused expert work without turning SMEs into proposal coordinators.', '/60min-meeting', 'Review the workflow'],
+    cta: ['Bring the response that keeps stalling', 'See how missing knowledge becomes focused expert work without turning SMEs into proposal coordinators.', '/30min-meeting', 'Review the workflow'],
     related: ['aec-operational-memory', 'source-grounded-proposal-drafting', 'rfp-compliance-matrix'],
   },
   {
@@ -1616,7 +1616,7 @@ function schemaFor(page) {
       datePublished: page.datePublished, dateModified: pageDates[`/${page.slug}/`],
       author: { '@id': `${SITE}/#org` }, publisher: { '@id': `${SITE}/#org` },
       mainEntityOfPage: { '@id': `${canonical}#webpage` },
-      image: `${SITE}/og-image-geo-20260814.png`,
+      image: `${SITE}/og-image-20261228.png`,
       articleSection: 'Customer stories',
     });
     graph.find(item => item['@id'] === `${canonical}#webpage`).mainEntity = { '@id': `${canonical}#story` };
@@ -1633,7 +1633,7 @@ function schemaFor(page) {
       datePublished: page.datePublished, dateModified: pageDates[`/${page.slug}/`],
       author: { '@id': `${SITE}/#org` }, publisher: { '@id': `${SITE}/#org` },
       mainEntityOfPage: { '@id': `${canonical}#webpage` },
-      image: `${SITE}/og-image-geo-20260814.png`, articleSection: 'Software comparisons',
+      image: `${SITE}/og-image-20261228.png`, articleSection: 'Software comparisons',
       about, citation: page.sources.map(source => new URL(source.url, SITE).href),
     });
     const webPage = graph.find(item => item['@id'] === `${canonical}#webpage`);
@@ -1653,7 +1653,7 @@ function schemaFor(page) {
       datePublished: page.datePublished, dateModified: pageDates[`/${page.slug}/`],
       author: { '@id': `${SITE}/#org` }, publisher: { '@id': `${SITE}/#org` },
       mainEntityOfPage: { '@id': `${canonical}#webpage` },
-      image: `${SITE}/og-image-geo-20260814.png`, articleSection: 'Software comparisons',
+      image: `${SITE}/og-image-20261228.png`, articleSection: 'Software comparisons',
       about,
     });
     const webPage = graph.find(item => item['@id'] === `${canonical}#webpage`);
@@ -1755,10 +1755,10 @@ function renderNav() {
           <a href="/security/">Security guide</a>
           <a href="/about/">About</a>
           <a href="/rfp-grader/">RFP Grader</a>
-          <a href="/60min-meeting">Book a Propagent demo</a>
+          <a href="/30min-meeting">Book a Propagent demo</a>
         </nav>
       </details>
-      <a href="/60min-meeting" class="btn btn-primary btn-sm content-nav-cta">Book a Propagent demo</a>
+      <a href="/30min-meeting" class="btn btn-primary btn-sm content-nav-cta">Book a Propagent demo</a>
     </div>
   </header>`;
 }
@@ -1776,7 +1776,7 @@ function renderFooter() {
       </div>
       <div><span class="mono-label">Explore</span><a href="/resources/">Resources</a><a href="/ai-proposal-management-aec/">AI proposal management</a><a href="/rfp-grader/">RFP Grader</a></div>
       <div><span class="mono-label">Company</span><a href="/about/">About</a><a href="/press/">Press & Media</a><a href="/security/">Security</a><a href="/privacy/">Privacy</a><a href="/terms/">Terms</a><a href="/sms/">Text messages</a><a href="mailto:daniel@propagent.ai">Contact</a></div>
-      <div><span class="mono-label">Evaluate</span><a href="/pricing/">Pricing</a><a href="/60min-meeting">Book a Propagent demo</a><a href="/rfp-grader/">Grade an RFP</a></div>
+      <div><span class="mono-label">Evaluate</span><a href="/pricing/">Pricing</a><a href="/30min-meeting">Book a Propagent demo</a><a href="/rfp-grader/">Grade an RFP</a></div>
     </div>
     <div class="container content-footer-bottom"><span>© ${new Date().getUTCFullYear()} Propagent</span><span>The system carries the process. People apply judgment and approve the response.</span></div>
   </footer>`;
@@ -1802,16 +1802,16 @@ function renderPage(page) {
   <meta property="og:title" content="${escapeHtml(page.title)}">
   <meta property="og:description" content="${escapeHtml(page.description)}">
   <meta property="og:url" content="${canonical}">
-  <meta property="og:image" content="${SITE}/og-image-geo-20260814.png">
+  <meta property="og:image" content="${SITE}/og-image-20261228.png">
   <meta name="twitter:card" content="summary_large_image">
   <meta name="twitter:title" content="${escapeHtml(page.title)}">
   <meta name="twitter:description" content="${escapeHtml(page.description)}">
-  <meta name="twitter:image" content="${SITE}/og-image-geo-20260814.png">
+  <meta name="twitter:image" content="${SITE}/og-image-20261228.png">
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&amp;family=JetBrains+Mono:wght@400;500;600&amp;family=Fraunces:opsz,wght@9..144,500;9..144,600&amp;display=swap" rel="stylesheet">
-  <link rel="stylesheet" href="/styles.css?v=20260814-geo">
-  <link rel="stylesheet" href="/content-pages.css?v=20261113-roundup-rows">
+  <link rel="stylesheet" href="/styles.css?v=20261228">
+  <link rel="stylesheet" href="/content-pages.css?v=20261207-qa">
   <script type="application/ld+json">${schemaFor(page)}</script>
 </head>
 <body class="content-page content-page--${escapeHtml(page.slug.replaceAll('/', '-'))}">
@@ -1904,7 +1904,7 @@ function renderGuideMain(page) {
       <span class="mono-label">${escapeHtml(page.eyebrow)}</span><h1>${escapeHtml(page.h1)}</h1>
       <p class="guide-byline">By Propagent · ${comparison ? 'Reviewed' : 'Updated'} <time datetime="${pageDates[`/${page.slug}/`]}">${new Intl.DateTimeFormat('en-US', { month: 'long', day: 'numeric', year: 'numeric', timeZone: 'UTC' }).format(new Date(pageDates[`/${page.slug}/`]))}</time></p>
       <p class="content-answer" data-direct-answer>${escapeHtml(page.answer)}</p>
-      ${roundup ? '<p class="comparison-disclosure">Published by Propagent, one of the products compared. Product information reflects each vendor’s published materials as of November 13, 2026. <a href="#methodology">How this comparison was prepared</a>.</p>' : comparison ? '<p class="comparison-disclosure">Published by Propagent. Competitor claims link to vendor sources; customer results and fictional examples are labeled separately. <a href="#sources">Sources and review method</a>.</p><a class="btn btn-primary comparison-header-cta" href="/60min-meeting">See Propagent on your pursuit</a>' : ''}
+      ${roundup ? '<p class="comparison-disclosure">Published by Propagent, one of the products compared. Product information reflects each vendor’s published materials as of November 13, 2026. <a href="#methodology">How this comparison was prepared</a>.</p>' : comparison ? '<p class="comparison-disclosure">Published by Propagent. Competitor claims link to vendor sources; customer results and fictional examples are labeled separately. <a href="#sources">Sources and review method</a>.</p><a class="btn btn-primary comparison-header-cta" href="/30min-meeting">See Propagent on your pursuit</a>' : ''}
       <nav class="guide-jumps" aria-label="In this guide">${page.sections.map(section => `<a href="#${section.id}">${escapeHtml(section.eyebrow)}</a>`).join('')}</nav>
     </header>
     ${renderSections(page.sections)}
