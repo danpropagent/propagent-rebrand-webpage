@@ -258,13 +258,13 @@ const pressArchiveMedia = Object.freeze(publicPressMedia.filter((item) => !featu
 const pressVisibleMedia = Object.freeze([...featuredPressMedia, ...pressArchiveMedia]);
 
 const formatPrice = (tier) => tier.price === null ? 'Custom' : `$${tier.price.toLocaleString('en-US')}/month`;
-const responseCountQuestion = 'Any RFP, RFQ, RFI, or DDQ you run through Propagent, including opportunities you no-bid after Go / No-Go.';
+const responseCountQuestion = 'Any RFP, RFQ, RFI, DDQ, or SF 330 response you submit. Opportunities you no-bid after Go / No-Go do not count.';
 const overagePolicy = 'We track usage on a three-month rolling average. If you are on pace to pass your plan’s ceiling, we tell you early, and when you reach it, upgrading is your call. Billing never increases automatically.';
 
 const pricingPage = {
   slug: 'pricing',
   datePublished: '2026-11-18',
-  dateModified: '2026-11-18',
+  dateModified: '2026-12-28',
   title: 'Propagent Pricing: AEC Proposal Software Plans from $500/month',
   navLabel: 'Pricing',
   eyebrow: 'Pricing',
@@ -283,7 +283,7 @@ const pricingPage = {
       id: 'plans',
       eyebrow: 'Plans',
       title: 'Five plans, one full workflow.',
-      paragraphs: ['Choose the plan that covers the responses your firm submits or qualifies in a year. Every plan includes requirements analysis, go/no-go support, evidence-backed drafting, expert coordination, review and reusable pursuit knowledge.'],
+      paragraphs: ['Choose the plan that covers the responses your firm submits in a year. Every plan includes requirements analysis, go/no-go support, evidence-backed drafting, expert coordination, review and reusable pursuit knowledge.'],
       table: {
         caption: 'Propagent plans and prices',
         headers: ['Plan', 'Price', 'Annual responses', 'Who it is for'],
@@ -1269,7 +1269,7 @@ export const pageSlugs = Object.freeze(pages.map((page) => `/${page.slug}/`));
 
 // Dates represent substantive content edits, never the clock time of a rebuild.
 export const pageDates = Object.freeze(Object.fromEntries([
-  ['/', '2026-11-18'], ['/rfp-grader/', CONTENT_DATE],
+  ['/', '2026-12-28'], ['/rfp-grader/', CONTENT_DATE],
   ...pages.map(page => [`/${page.slug}/`, page.dateModified || modifiedDates[page.slug] || CONTENT_DATE]),
 ]));
 

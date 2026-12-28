@@ -246,8 +246,8 @@ clients receive more hands-on time from our team, with support scoped to the fir
   operations. Custom response volume, full workflow included, with
   implementation and support scoped to your firm.
 
-**What counts as a response:** any RFP, RFQ, RFI, or DDQ you run through
-Propagent — including opportunities you no-bid after Go / No-Go. We track usage on a
+**What counts as a response:** any RFP, RFQ, RFI, DDQ, or SF 330 response you
+submit. Opportunities you no-bid after Go / No-Go do not count. We track usage on a
 three-month rolling average: if you're on pace to pass your tier's ceiling,
 we tell you early — and when you reach it, upgrading is your call. Billing
 never increases automatically.
@@ -297,8 +297,8 @@ tier includes the full workflow; tiers are based on annual response volume,
 not seat counts. Larger-volume clients receive more hands-on time from our team.
 
 **What counts as a response?**
-A response is any RFP, RFQ, RFI, or DDQ you run through Propagent — including
-opportunities you no-bid after Go / No-Go. We track usage on a three-month
+A response is any RFP, RFQ, RFI, DDQ, or SF 330 response you submit.
+Opportunities you no-bid after Go / No-Go do not count. We track usage on a three-month
 rolling average: if you're on pace to pass your tier's ceiling, we tell you
 early — and when you reach it, upgrading is your call. Billing never
 increases automatically.
