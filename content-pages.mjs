@@ -20,7 +20,7 @@ const modifiedDates = {
   'rfp-compliance-matrix': '2026-10-06',
   'ai-proposal-management-aec': '2026-11-09',
   security: '2026-09-23',
-  press: '2026-09-08',
+  press: '2026-12-28',
 };
 
 // Legal pages (/privacy/, /terms/, /sms/). Change this wording only with
@@ -128,9 +128,25 @@ const pressMedia = Object.freeze({
   ],
   speaking: [
     {
+      outlet: 'BuiltWorlds 2027 AI/ML Conference',
+      title: 'Propagent at the BuiltWorlds 2027 AI/ML Conference',
+      date: 'Upcoming \u00b7 February 17\u201318, 2027',
+      isoDate: '2027-02-17',
+      format: 'AEC conference',
+      relationshipLabel: 'Propagent AEC conference appearance',
+      summary: 'Propagent co-founder and CEO Daniel Beecham is a listed speaker at this two-day conference on AI and machine learning in the built environment.',
+      url: 'https://builtworlds.com/event/2027-ai-ml-conference/',
+      cta: 'View the event',
+      relatedHref: '/ai-proposal-management-aec/',
+      relatedLabel: 'See the pursuit workflow',
+      relationship: 'speaking',
+      schemaType: 'Event',
+      location: 'Austin, Texas',
+    },
+    {
       outlet: 'AEC.AI Summit, presented by SMPS',
       title: 'Practical AI for the Pursuit: Qualify Sharper, Respond from Real Firm Knowledge',
-      date: 'Upcoming \u00b7 November 18\u201320, 2026',
+      date: 'November 18\u201320, 2026',
       isoDate: '2026-11-18',
       format: 'AEC conference session',
       relationshipLabel: 'Propagent AEC conference session',
@@ -237,6 +253,7 @@ const publicPressUrls = Object.freeze([
   pressMedia.speaking[0].url,
   pressMedia.coverage[0].url,
   pressMedia.speaking[1].url,
+  pressMedia.speaking[2].url,
   pressMedia.coverage[1].url,
 ]);
 const publicPressUrlSet = new Set(publicPressUrls);

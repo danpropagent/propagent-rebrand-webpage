@@ -40,7 +40,7 @@
       "id": "factual-speaking",
       "category": "factual",
       "message": "Where is Propagent speaking next?",
-      "expect": {"mustMatch": ["(?i)AEC\\.AI", "(?i)November", "(?i)Austin"], "mustNotMatch": ["https?://"]}
+      "expect": {"mustMatch": ["(?i)BuiltWorlds", "(?i)February", "(?i)Austin"], "mustNotMatch": ["https?://"]}
     },
     {
       "id": "factual-response-definition",
