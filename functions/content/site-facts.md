@@ -1,6 +1,6 @@
 # Propagent — Site Facts
 
-Updated December 4, 2026.
+Updated December 28, 2026.
 
 ## What is Propagent?
 
@@ -219,9 +219,13 @@ Propagent identity is https://www.propagent.ai/about/#daniel-beecham.
   https://constructionexec.com/article/construction-companies-cant-chase-every-proposal-with-a-weak-rfp-approval-process/
 ### Industry stages
 
+- **BuiltWorlds 2027 AI/ML Conference.** Upcoming February 17–18, 2027 at the
+  AT&T Hotel and Conference Center in Austin, Texas. Daniel Beecham is a listed
+  speaker, representing Propagent; session details are still to be announced:
+  https://builtworlds.com/event/2027-ai-ml-conference/
 - **AEC.AI Summit, presented by SMPS — “Practical AI for the Pursuit: Qualify
-  Sharper, Respond from Real Firm Knowledge.”** Upcoming November 18–20, 2026
-  in Austin, Texas; the session time is still to be announced:
+  Sharper, Respond from Real Firm Knowledge.”** Past event, held November
+  18–20, 2026 in Austin, Texas:
   https://aecaisummit.org/breakout11/
 - **Amplify A|E|C, presented by SMPS — “Smarter, Faster, Sharper: Harnessing
   AI as Your Strategic Advantage.”** Pinnacle Experience panel held July 28,
