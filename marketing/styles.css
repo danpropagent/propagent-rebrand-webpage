@@ -3395,7 +3395,6 @@ a:hover { color: var(--accent-primary-strong); }
 
 @media (max-width: 640px) {
   .topbar-status .btn { padding: 6px 12px; font-size: 16px; }
-  .cta-long { display: none; }
 
   /* Ask button shrinks to a small pill so it covers less of the page. */
   .ask-launcher { padding: 10px 14px; right: 12px; bottom: 12px; }

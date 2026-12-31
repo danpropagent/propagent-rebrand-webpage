@@ -289,7 +289,7 @@ const pricingPage = {
   h1: 'Pricing based on response volume, not seats.',
   description: 'Propagent pricing for AEC firms: $500/month for up to 10 annual responses, $1,000 for 25, $2,000 for 50, $5,000 for 200, and custom Enterprise plans. Every plan includes the full proposal workflow.',
   answer: pricingAnswer,
-  heroPrimary: ['Book a Propagent demo', '/30min-meeting'],
+  heroPrimary: ['Book a demo', '/30min-meeting'],
   answerSecondary: ['Compare AEC proposal software', '/best-aec-proposal-software/'],
   highlights: [
     ['From $500/month', 'Starter covers up to 10 responses a year, for small firms and firms that bid selectively.'],
@@ -349,7 +349,7 @@ const pricingPage = {
     ['What happens if we go over our plan’s response count?', overagePolicy],
     ['Do higher plans unlock more features?', 'No. Every plan includes the full workflow. Higher plans cover more responses, and larger-volume clients receive more hands-on time from our team.'],
   ],
-  cta: ['Find the right plan for your volume', 'Bring a recent RFP and your annual response count. We will walk through the workflow on your own pursuit.', '/30min-meeting', 'Book a Propagent demo'],
+  cta: ['Find the right plan for your volume', 'Bring a recent RFP and your annual response count. We will walk through the workflow on your own pursuit.', '/30min-meeting', 'Book a demo'],
   related: ['best-aec-proposal-software', 'aec-proposal-software-guide', 'security'],
 };
 
@@ -435,7 +435,7 @@ const pages = [
       ['Does Propagent replace the proposal team?', 'No. Propagent carries requirements analysis, coordination, content maturity, and quality checks while people contribute expertise, set strategy, resolve exceptions, and approve the response.'],
       ['Can I evaluate Propagent with a real RFP?', 'Yes. Use the free RFP Grader for an initial read or book a Propagent demo and bring a live opportunity.'],
     ],
-    cta: ['See Propagent on a real pursuit', 'Bring an RFP. We will show how the requirements, gaps, evidence, expert input, and review connect.', '/30min-meeting', 'Book a Propagent demo'],
+    cta: ['See Propagent on a real pursuit', 'Bring an RFP. We will show how the requirements, gaps, evidence, expert input, and review connect.', '/30min-meeting', 'Book a demo'],
     related: ['about', 'ai-proposal-management-aec', 'security'],
   },
   {
@@ -499,7 +499,7 @@ const pages = [
       ['How is Propagent different from a proposal writing tool?', 'Writing is one step. Propagent manages the connected response process: requirements, evidence, planning, expert coordination, content maturity, review, and reusable institutional knowledge.'],
       ['Where can I learn more?', 'Explore the resource library, use the free RFP Grader, or book a Propagent demo with a real opportunity.'],
     ],
-    cta: ['Bring us the work, not a hypothetical', 'Use a real opportunity to see how Propagent connects the RFP, the firm’s proof, focused expert input, and final review.', '/30min-meeting', 'Book a Propagent demo'],
+    cta: ['Bring us the work, not a hypothetical', 'Use a real opportunity to see how Propagent connects the RFP, the firm’s proof, focused expert input, and final review.', '/30min-meeting', 'Book a demo'],
     related: ['press', 'ai-proposal-management-aec', 'resources'],
   },
   {
@@ -637,7 +637,7 @@ const pages = [
       ['Does Propagent connect to our existing systems?', connectionAnswer],
       ['Can Propagent run on-premises or in a local cloud?', deploymentOptions],
     ],
-    cta: ['See the full pursuit workflow', 'Bring an RFP, RFQ, SOQ, or SF 330 pursuit and see how Propagent connects requirements, evidence, expert input, drafting, and review.', '/30min-meeting', 'Book a Propagent demo'],
+    cta: ['See the full pursuit workflow', 'Bring an RFP, RFQ, SOQ, or SF 330 pursuit and see how Propagent connects requirements, evidence, expert input, drafting, and review.', '/30min-meeting', 'Book a demo'],
     related: ['aec-operational-memory', 'rfp-compliance-matrix', 'source-grounded-proposal-drafting'],
   },
   {
@@ -1761,7 +1761,7 @@ function renderFooter() {
       </div>
       <div><span class="mono-label">Explore</span><a href="/resources/">Resources</a><a href="/ai-proposal-management-aec/">AI proposal management</a><a href="/rfp-grader/">RFP Grader</a></div>
       <div><span class="mono-label">Company</span><a href="/about/">About</a><a href="/press/">Press & Media</a><a href="/security/">Security</a><a href="/privacy/">Privacy</a><a href="/terms/">Terms</a><a href="/sms/">Text messages</a><a href="mailto:daniel@propagent.ai">Contact</a></div>
-      <div><span class="mono-label">Evaluate</span><a href="/pricing/">Pricing</a><a href="/30min-meeting">Book a Propagent demo</a><a href="/rfp-grader/">Grade an RFP</a></div>
+      <div><span class="mono-label">Evaluate</span><a href="/pricing/">Pricing</a><a href="/30min-meeting">Book a demo</a><a href="/rfp-grader/">Grade an RFP</a></div>
     </div>
     <div class="container content-footer-bottom"><span>© ${new Date().getUTCFullYear()} Propagent</span><span>The system carries the process. People apply judgment and approve the response.</span></div>
   </footer>`;
@@ -1795,7 +1795,7 @@ function renderPage(page) {
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&amp;family=JetBrains+Mono:wght@400;500;600&amp;family=Fraunces:opsz,wght@9..144,500;9..144,600&amp;display=swap" rel="stylesheet">
-  <link rel="stylesheet" href="/styles.css?v=20261231-logo">
+  <link rel="stylesheet" href="/styles.css?v=20261231-demo">
   <link rel="stylesheet" href="/content-pages.css?v=20261231-text">
   <link rel="stylesheet" href="/nav.css?v=20261231-logo">
   <script defer src="/nav.js?v=20261231"></script>

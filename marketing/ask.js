@@ -120,7 +120,9 @@
     // Defense in depth: same-site paths and the founder mailto only.
     var ok = cta.url.indexOf("/") === 0 || cta.url === "mailto:daniel@propagent.ai";
     if (!ok) return;
-    var a = el("a", "ask-cta", cta.label + " →");
+    // The server still sends the longer demo label; on our own site the name is redundant.
+    var label = cta.type === "demo" ? "Book a demo" : cta.label;
+    var a = el("a", "ask-cta", label + " →");
     a.href = cta.url;
     a.addEventListener("click", function () {
       track("Ask CTA Click", {type: cta.type || "unknown"});
@@ -158,9 +160,9 @@
     }).then(function (res) {
       if (res.status === 429 || res.status === 503) {
         var capacity = "We're at capacity right now — email " +
-          "daniel@propagent.ai or book a Propagent demo below.";
+          "daniel@propagent.ai or book a demo below.";
         addMsg("assistant", capacity);
-        addCta({type: "demo", label: "Book a Propagent demo", url: "/30min-meeting"});
+        addCta({type: "demo", label: "Book a demo", url: "/30min-meeting"});
         return null;
       }
       if (!res.ok) throw new Error("HTTP " + res.status);
