@@ -161,8 +161,7 @@ const renderMobileItem = (item, currentPath) => {
 export const renderTopbarInner = (currentPath = '') => `
     <div class="container topbar-inner">
       <a class="brand" href="/" aria-label="Propagent home">
-        <span class="brand-mark"><img src="/logo.svg" alt="" width="26" height="26"></span>
-        <span class="brand-name">Propagent</span>
+        <img class="brand-logo" src="/propagent-logo-white.svg" alt="" width="200" height="19">
       </a>
       <nav class="site-nav" aria-label="Primary">
         <ul class="site-nav-list">
