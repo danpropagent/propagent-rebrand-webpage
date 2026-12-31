@@ -92,12 +92,12 @@ html:not(.nav-ready) .site-nav-item:focus-within .site-nav-panel { visibility: v
 .site-menu-top {
   display: flex; align-items: center; justify-content: space-between;
   min-height: 56px; border-bottom: 1px solid var(--border-default);
-  color: var(--text-primary); font-size: 17px; font-weight: 500;
+  color: var(--text-primary); font-size: 18px; font-weight: 500;
 }
 .site-menu-links { padding: 18px 0 14px; border-bottom: 1px solid var(--border-default); }
 .site-menu-links .site-nav-heading { margin: 0 0 4px; }
 .site-menu-link + .site-nav-heading { margin-top: 18px; }
-.site-menu-link { display: flex; align-items: center; min-height: 44px; color: var(--text-primary); font-size: 15px; }
+.site-menu-link { display: flex; align-items: center; min-height: 44px; color: var(--text-primary); font-size: 17px; }
 .site-menu-link[aria-current="page"] { color: var(--accent-primary); }
 .site-menu-login { display: none; }
 
