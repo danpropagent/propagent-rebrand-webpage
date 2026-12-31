@@ -44,12 +44,14 @@ jobs:
           STATUS=0
           OUTPUT=$(npx firebase-tools hosting:channel:deploy "$CHANNEL_ID" --project propagentlanding --expires 7d --json) || STATUS=$?
           echo "$OUTPUT"
+          # The predeploy tests print before the result, so keep only the final JSON object.
+          RESULT=$(echo "$OUTPUT" | tac | sed '/^{$/q' | tac)
           if [ "$STATUS" -ne 0 ]; then
-            echo "::error::Preview deploy failed: $(echo "$OUTPUT" | jq -r '.error // "see the output above"' 2>/dev/null | head -n 1)"
+            echo "::error::Preview deploy failed: $(echo "$RESULT" | jq -r '.error // "see the output above"' 2>/dev/null | head -n 1)"
             exit "$STATUS"
           fi
-          PREVIEW_URL=$(echo "$OUTPUT" | jq -r '.result | to_entries[0].value.url')
-          EXPIRE_TIME=$(echo "$OUTPUT" | jq -r '.result | to_entries[0].value.expireTime')
+          PREVIEW_URL=$(echo "$RESULT" | jq -r '.result | to_entries[0].value.url')
+          EXPIRE_TIME=$(echo "$RESULT" | jq -r '.result | to_entries[0].value.expireTime')
           echo "preview_url=$PREVIEW_URL" >> "$GITHUB_OUTPUT"
           echo "expire_time=$EXPIRE_TIME" >> "$GITHUB_OUTPUT"
 
