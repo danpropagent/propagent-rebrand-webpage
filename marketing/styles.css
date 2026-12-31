@@ -1530,6 +1530,7 @@ a:hover { color: var(--accent-primary-strong); }
 .customer-logo--market img {
   width: 218px;
   max-height: 46px;
+  opacity: 0.9; /* thin lettering reads fainter than the other two */
 }
 .customer-logo--mckibbon img {
   width: 188px;
