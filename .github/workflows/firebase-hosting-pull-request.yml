@@ -42,7 +42,7 @@ jobs:
           CHANNEL_ID="pr-${{ github.event.pull_request.number }}"
           # With --json the error goes to stdout, so print the output before failing.
           STATUS=0
-          OUTPUT=$(npx firebase-tools hosting:channel:deploy "$CHANNEL_ID" --only hosting --project propagentlanding --expires 7d --json) || STATUS=$?
+          OUTPUT=$(npx firebase-tools hosting:channel:deploy "$CHANNEL_ID" --project propagentlanding --expires 7d --json) || STATUS=$?
           echo "$OUTPUT"
           if [ "$STATUS" -ne 0 ]; then
             echo "::error::Preview deploy failed: $(echo "$OUTPUT" | jq -r '.error // "see the output above"' 2>/dev/null | head -n 1)"
