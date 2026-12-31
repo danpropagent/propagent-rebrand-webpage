@@ -7,6 +7,7 @@ import { customerStory, customerStoryPath, renderCaseMethodology } from './buyer
 import { renderResponseWalkthrough } from './response-walkthrough.mjs';
 import { comparisonPages, renderComparisonTable, renderComparisonSources, renderComparisonExample } from './comparison-pages.mjs';
 import { roundupPage, renderRoundupTable, renderRoundupVendors } from './roundup-page.mjs';
+import { renderTopbar } from './site-nav.mjs';
 import { pricingAnswer, pricingTiers, inputFormats, outputFormats, connectionRows, connectionAnswer, submissionAnswer, modelTrainingPolicy,deploymentOptions, retentionPolicy, pursuitPlatformAnswer, pursuitPlatformCapabilities } from './buyer-capabilities.mjs';
 
 const SITE = 'https://www.propagent.ai';
@@ -1747,39 +1748,6 @@ function schemaFor(page) {
   return JSON.stringify({ '@context': 'https://schema.org', '@graph': graph }).replaceAll('<', '\\u003c');
 }
 
-function renderNav() {
-  return `
-  <header class="topbar">
-    <div class="container topbar-inner">
-      <a class="brand" href="/" aria-label="Propagent home">
-        <span class="brand-mark"><img src="/logo.svg" alt="" width="26" height="26"></span>
-        <span class="brand-name">Propagent</span>
-      </a>
-      <nav class="topbar-nav content-nav" aria-label="Primary navigation">
-        <a href="/ai-proposal-management-aec/">How it works</a>
-        <a href="/resources/">Resources</a>
-        <a href="/pricing/">Pricing</a>
-        <a href="/security/">Security</a>
-        <a href="/about/">About</a>
-        <a href="/rfp-grader/">RFP Grader</a>
-      </nav>
-      <details class="mobile-nav">
-        <summary aria-label="Open navigation">Menu</summary>
-        <nav class="mobile-nav-panel" aria-label="Mobile navigation">
-          <a href="/ai-proposal-management-aec/">How it works</a>
-          <a href="/resources/">Resources</a>
-          <a href="/pricing/">Pricing</a>
-          <a href="/security/">Security guide</a>
-          <a href="/about/">About</a>
-          <a href="/rfp-grader/">RFP Grader</a>
-          <a href="/30min-meeting">Book a Propagent demo</a>
-        </nav>
-      </details>
-      <a href="/30min-meeting" class="btn btn-primary btn-sm content-nav-cta">Book a Propagent demo</a>
-    </div>
-  </header>`;
-}
-
 function renderFooter() {
   return `
   <footer class="content-footer">
@@ -1827,13 +1795,15 @@ function renderPage(page) {
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&amp;family=JetBrains+Mono:wght@400;500;600&amp;family=Fraunces:opsz,wght@9..144,500;9..144,600&amp;display=swap" rel="stylesheet">
-  <link rel="stylesheet" href="/styles.css?v=20261228">
-  <link rel="stylesheet" href="/content-pages.css?v=20261207-qa">
+  <link rel="stylesheet" href="/styles.css?v=20261231">
+  <link rel="stylesheet" href="/content-pages.css?v=20261231">
+  <link rel="stylesheet" href="/nav.css?v=20261231">
+  <script defer src="/nav.js?v=20261231"></script>
   <script type="application/ld+json">${schemaFor(page)}</script>
 </head>
 <body class="content-page content-page--${escapeHtml(page.slug.replaceAll('/', '-'))}">
   <a class="content-skip" href="#main">Skip to content</a>
-  ${renderNav()}
+  ${renderTopbar(`/${page.slug}/`)}
   ${page.slug === 'press' ? renderPressMain(page) : page.template === 'case' ? renderCaseMain(page) : ['guide', 'comparison', 'roundup'].includes(page.template) ? renderGuideMain(page) : `<main id="main">
     <header class="content-hero">
       <div class="container">

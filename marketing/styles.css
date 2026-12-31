@@ -133,15 +133,6 @@ a:hover { color: var(--accent-primary-strong); }
 }
 .topbar-status { display: flex; align-items: center; gap: 14px; }
 
-.topbar-nav { display: inline-flex; gap: 2px; }
-.topbar-nav a {
-  font-size: 13px;
-  color: var(--text-secondary);
-  padding: 8px 12px;
-  border-radius: 6px;
-}
-.topbar-nav a:hover { color: var(--text-primary); background: var(--surface-hover); }
-
 .brand { display: inline-flex; align-items: center; gap: 10px; text-decoration: none; color: inherit; }
 .brand-mark {
   width: 26px; height: 26px;
@@ -3336,61 +3327,6 @@ a:hover { color: var(--accent-primary-strong); }
   }
 }
 
-/* Responsive navigation shared by the homepage, resource pages, and grader. */
-.mobile-nav {
-  position: relative;
-  display: none;
-  margin-left: auto;
-}
-
-.mobile-nav summary {
-  padding: 8px 11px;
-  border: 1px solid var(--border-default);
-  border-radius: var(--radius-lg);
-  color: var(--text-secondary);
-  font-family: var(--font-mono);
-  font-size: 12px;
-  letter-spacing: 0.06em;
-  text-transform: uppercase;
-  cursor: pointer;
-  list-style: none;
-}
-
-.mobile-nav summary::-webkit-details-marker { display: none; }
-.mobile-nav[open] summary { border-color: var(--border-accent); color: var(--text-primary); }
-
-.mobile-nav-panel {
-  position: absolute;
-  top: calc(100% + 10px);
-  right: 0;
-  z-index: 200;
-  display: grid;
-  width: min(280px, calc(100vw - 32px));
-  padding: 10px;
-  border: 1px solid var(--border-accent);
-  border-radius: var(--radius-xl);
-  background: rgba(10, 10, 10, 0.98);
-  box-shadow: var(--shadow-lg);
-}
-
-.mobile-nav-panel a {
-  padding: 12px 11px;
-  border-radius: var(--radius-lg);
-  color: var(--text-secondary);
-  font-size: 14px;
-}
-
-.mobile-nav-panel a:hover { background: var(--surface-hover); color: var(--text-primary); }
-
-@media (max-width: 1100px) {
-  .topbar-nav { display: none; }
-  .mobile-nav { display: block; }
-}
-
-@media (max-width: 640px) {
-  .topbar-status { display: none; }
-}
-
 /* ============================================================================
    QA pass, December 2026: accessibility and mobile fixes
    ============================================================================ */
@@ -3436,25 +3372,6 @@ a:hover { color: var(--accent-primary-strong); }
   filter: invert(0.93) hue-rotate(215deg) saturate(0.85) contrast(0.92);
 }
 
-/* Mobile menu: the demo link stands out from the section links. */
-.mobile-nav-panel a.mobile-nav-cta {
-  margin-top: 6px;
-  background: var(--accent-primary); color: #0A0A0A;
-  font-weight: 600; text-align: center;
-}
-.mobile-nav-panel a.mobile-nav-cta:hover { background: var(--accent-primary-strong); color: #fff; }
-
-.mobile-nav summary {
-  display: inline-flex; align-items: center;
-  min-height: 44px; padding: 0 14px;
-}
-
-@media (max-width: 1100px) {
-  /* Demo button stays in the header, next to the menu. */
-  .topbar-status { margin-left: auto; }
-  .mobile-nav { margin-left: 10px; order: 3; }
-}
-
 @media (max-width: 980px) {
   /* 44px touch targets. */
   .btn { min-height: 44px; }
@@ -3480,8 +3397,6 @@ a:hover { color: var(--accent-primary-strong); }
 }
 
 @media (max-width: 640px) {
-  /* Overrides the earlier rule that hid the header demo button on phones. */
-  .topbar-status { display: flex; }
   .topbar-status .btn { padding: 6px 12px; font-size: 13px; }
   .cta-long { display: none; }
 
@@ -3536,4 +3451,16 @@ a:hover { color: var(--accent-primary-strong); }
   .hero-demo { --stage: calc(100% + min(190px, max(32px, (100vw - 1280px) / 2 + 32px))); }
   .hero-demo-stage { width: var(--stage); aspect-ratio: 1.1; }
   .hero-demo-button { right: auto; left: calc(var(--stage) * .565); bottom: -6px; }      /* just past "Due" on the line of checks */
+  /* The demo is taller than a laptop window, so the headline and buttons centre on the window, not on the demo. */
+  .hero-left { align-self: start; justify-content: center; min-height: calc(100dvh - 225px); }
+}
+@media (min-width: 981px) and (max-height: 820px) {
+  .hero { padding: 40px 0 56px; }
+  .hero-left { min-height: calc(100dvh - 145px); }
+  .hero-demo { --stage: min(calc(100% + min(190px, max(32px, (100vw - 1280px) / 2 + 32px))), calc((100dvh - 145px) * 1.1)); }
+  /* At this size the demo stops short of the window edge, so its last column fades out instead of being cut. */
+  .hero-demo::after {
+    content: ""; position: absolute; top: -64px; bottom: -32px; left: calc(var(--stage) * .84); width: calc(var(--stage) * .32);
+    background: linear-gradient(to right, transparent, var(--surface-base) 48%); pointer-events: none;
+  }
 }

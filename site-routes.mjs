@@ -6,6 +6,8 @@ export const marketingFiles = [
   'ask.js',
   'briefing.html',
   'logo.svg',
+  'nav.css',
+  'nav.js',
   'og-image-geo-20260814.png',
   'og-image-20261228.png',
   'pursuit-week.js',

@@ -6,6 +6,7 @@ import { renderWorksheets } from './worksheets.mjs';
 import { indexNowKey } from './indexnow-config.mjs';
 import { complianceWorkbook } from './compliance-example.mjs';
 import { fictionalPacketPath, packetText } from './response-walkthrough.mjs';
+import { injectTopbar } from './site-nav.mjs';
 
 import {
   llmsResourceLinks,
@@ -29,6 +30,9 @@ mkdirSync(dist, { recursive: true });
 for (const file of marketingFiles) {
   cpSync(resolve(marketing, file), resolve(dist, file));
 }
+
+const homepage = resolve(dist, 'index.html');
+writeFileSync(homepage, injectTopbar(readFileSync(homepage, 'utf8'), '/'));
 
 for (const directory of marketingDirectories) {
   cpSync(resolve(marketing, directory), resolve(dist, directory), { recursive: true });
