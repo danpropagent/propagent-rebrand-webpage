@@ -170,7 +170,7 @@ export const renderTopbarInner = (currentPath = '') => `
       </nav>
       <div class="topbar-status">
         <a class="site-nav-login" href="${LOGIN}">Log in</a>
-        <a href="${DEMO}" class="btn btn-primary btn-sm" aria-label="Book a Propagent demo"><span>Book a <span class="cta-long">Propagent </span>demo</span></a>
+        <a href="${DEMO}" class="btn btn-primary btn-sm">Book a demo</a>
       </div>
       <details class="site-menu">
         <summary aria-label="Menu"><span class="site-menu-icon" aria-hidden="true"></span></summary>
