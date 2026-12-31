@@ -1530,11 +1530,6 @@ a:hover { color: var(--accent-primary-strong); }
 .customer-logo--market img {
   width: 218px;
   max-height: 46px;
-  filter: grayscale(1) invert(1) contrast(1.12) brightness(1.22);
-  mix-blend-mode: screen;
-}
-.customer-logo--market:hover img {
-  mix-blend-mode: normal;
 }
 .customer-logo--mckibbon img {
   width: 188px;
