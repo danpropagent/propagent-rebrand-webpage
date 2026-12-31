@@ -10,6 +10,7 @@ export const marketingFiles = [
   'nav.js',
   'og-image-geo-20260814.png',
   'og-image-20261228.png',
+  'propagent-logo-white.svg',
   'pursuit-week.js',
   'reveal.js',
 ];

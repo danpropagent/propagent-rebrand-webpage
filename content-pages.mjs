@@ -1797,7 +1797,7 @@ function renderPage(page) {
   <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&amp;family=JetBrains+Mono:wght@400;500;600&amp;family=Fraunces:opsz,wght@9..144,500;9..144,600&amp;display=swap" rel="stylesheet">
   <link rel="stylesheet" href="/styles.css?v=20261231-logo">
   <link rel="stylesheet" href="/content-pages.css?v=20261231-text">
-  <link rel="stylesheet" href="/nav.css?v=20261231-text">
+  <link rel="stylesheet" href="/nav.css?v=20261231-logo">
   <script defer src="/nav.js?v=20261231"></script>
   <script type="application/ld+json">${schemaFor(page)}</script>
 </head>
