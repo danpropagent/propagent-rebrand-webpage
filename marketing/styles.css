@@ -3408,7 +3408,7 @@ a:hover { color: var(--accent-primary-strong); }
 }
 
 @media (max-width: 480px) {
-  /* Routing rows: role on its own line so the reply time never overflows. */
+  /* Source chips wrap so a long source never leaves its box. */
   .pm-cite-chip { white-space: normal; }
 }
 
