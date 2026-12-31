@@ -46,7 +46,9 @@ test('customer story is reachable through existing buyer paths and included in t
   const home = readFileSync(new URL('../marketing/index.html', import.meta.url), 'utf8');
   assert.ok(home.includes(`href="${customerStoryPath}"`));
   assert.ok(readFileSync(join(directory, 'sitemap.xml'), 'utf8').includes(`https://www.propagent.ai${customerStoryPath}`));
-  assert.doesNotMatch(story.match(/<nav class="topbar-nav[\s\S]*?<\/nav>/)[0], /customer-stories|workflow/);
+  const nav = story.match(/<nav class="site-nav"[\s\S]*?<\/nav>/)[0];
+  assert.ok(nav.includes(`href="${customerStoryPath}"`));
+  assert.doesNotMatch(nav, /href="\/workflow/);
 });
 
 test('implementation proof replaces the risk-count headline across public summaries', () => {
