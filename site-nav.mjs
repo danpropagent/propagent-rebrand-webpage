@@ -68,6 +68,7 @@ export const siteNav = [
       {
         title: 'Guides and comparisons',
         links: [
+          ['State of AI in AEC 2027', '/state-of-ai-in-aec/'],
           ['Resource library', '/resources/'],
           ['Buyer’s guide', '/aec-proposal-software-guide/'],
           ['Best AEC proposal software', '/best-aec-proposal-software/'],

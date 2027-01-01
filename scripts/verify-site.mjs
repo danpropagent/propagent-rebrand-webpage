@@ -13,6 +13,7 @@ import { complianceWorkbook } from '../compliance-example.mjs';
 import { customerStoryPath } from '../buyer-proof.mjs';
 import { fictionalPacketPath } from '../response-walkthrough.mjs';
 import { inputFormats, outputFormats, modelTrainingPolicy, deploymentOptions, retentionPolicy } from '../buyer-capabilities.mjs';
+import { reportPdfPath, reportMethodsPath, reportImages, reportShareImage } from '../report-page.mjs';
 import { indexNowKey } from '../indexnow-config.mjs';
 import { indexabilityErrors, textContent, discoveryDepths, robotsAllows, hostingRobotsHeaders } from './search-checks.mjs';
 
@@ -26,12 +27,18 @@ const VIRTUAL_ROUTES = new Set([
   '/60min-meeting',
   '/api/ask',
   '/api/gradeRfp',
+  '/api/report',
 ]);
 const REQUIRED_FILES = [
   `${indexNowKey}.txt`,
   ...worksheetFiles,
   complianceWorkbook,
   fictionalPacketPath,
+  reportPdfPath,
+  reportMethodsPath,
+  ...reportImages,
+  reportShareImage,
+  'report-form.js',
   '404.html',
   'analytics.js',
   'ask.js',
