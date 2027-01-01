@@ -3460,3 +3460,8 @@ a:hover { color: var(--accent-primary-strong); }
     background: linear-gradient(to right, transparent, var(--surface-base) 48%); pointer-events: none;
   }
 }
+
+/* Homepage link to the current report. */
+.home-report-link { display: inline-flex; flex-wrap: wrap; gap: 4px 10px; align-items: center; margin-bottom: 24px; padding: 8px 16px; color: var(--text-primary); background: var(--surface-raised); border: 1px solid var(--border-accent); border-radius: 999px; font-size: 15px; line-height: 1.4; text-decoration: none; }
+.home-report-link strong { color: var(--accent-primary); font-weight: 600; }
+.home-report-link:hover { border-color: var(--accent-primary); }

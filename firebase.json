@@ -47,6 +47,15 @@
     ],
     "headers": [
       {
+        "source": "/downloads/state-of-ai-in-aec-2027.pdf",
+        "headers": [
+          {
+            "key": "X-Robots-Tag",
+            "value": "noindex"
+          }
+        ]
+      },
+      {
         "source": "**/*.txt",
         "headers": [
           {
@@ -76,6 +85,10 @@
       {
         "source": "/api/ask",
         "function": "ask"
+      },
+      {
+        "source": "/api/report",
+        "function": "report"
       }
     ]
   }

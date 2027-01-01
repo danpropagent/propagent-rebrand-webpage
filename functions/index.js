@@ -80,3 +80,6 @@ exports.gradeRfp = require("./rfpGrader").gradeRfp;
 
 // Export the "Ask Propagent" concierge (/api/ask)
 exports.ask = require("./ask").ask;
+
+// Export the report request form (/api/report)
+exports.report = require("./reportRequest").report;

@@ -12,10 +12,11 @@ export const marketingFiles = [
   'og-image-20261228.png',
   'propagent-logo-white.svg',
   'pursuit-week.js',
+  'report-form.js',
   'reveal.js',
 ];
 
-export const marketingDirectories = ['hero-demo', 'logos'];
+export const marketingDirectories = ['hero-demo', 'logos', 'report'];
 
 export const staticFiles = ['404.html', 'robots.txt'];
 

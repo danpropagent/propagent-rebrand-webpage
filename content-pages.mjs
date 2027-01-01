@@ -7,13 +7,14 @@ import { customerStory, customerStoryPath, renderCaseMethodology } from './buyer
 import { renderResponseWalkthrough } from './response-walkthrough.mjs';
 import { comparisonPages, renderComparisonTable, renderComparisonSources, renderComparisonExample } from './comparison-pages.mjs';
 import { roundupPage, renderRoundupTable, renderRoundupVendors } from './roundup-page.mjs';
+import { reportPage, renderReportMain } from './report-page.mjs';
 import { renderTopbar } from './site-nav.mjs';
 import { pricingAnswer, pricingTiers, inputFormats, outputFormats, connectionRows, connectionAnswer, submissionAnswer, modelTrainingPolicy,deploymentOptions, retentionPolicy, pursuitPlatformAnswer, pursuitPlatformCapabilities } from './buyer-capabilities.mjs';
 
 const SITE = 'https://www.propagent.ai';
 const CONTENT_DATE = '2026-08-20';
 const modifiedDates = {
-  resources: '2026-11-18',
+  resources: '2026-12-31',
   'aec-proposal-software-guide': '2026-11-09',
   'customer-stories/aec-design-build-proposal': '2026-10-06',
   'aec-operational-memory': '2026-09-07',
@@ -21,7 +22,7 @@ const modifiedDates = {
   'rfp-compliance-matrix': '2026-10-06',
   'ai-proposal-management-aec': '2026-11-09',
   security: '2026-09-23',
-  press: '2026-12-28',
+  press: '2026-12-31',
 };
 
 // Legal pages (/privacy/, /terms/, /sms/). Change this wording only with
@@ -354,6 +355,7 @@ const pricingPage = {
 };
 
 const pages = [
+  reportPage,
   buyerGuide,
   customerStory,
   ...comparisonPages,
@@ -373,6 +375,13 @@ const pages = [
       ['People stay accountable', 'The system carries the process; people apply expertise, judgment, and approval.'],
     ],
     sections: [
+      {
+        eyebrow: 'New report',
+        title: 'State of AI in AEC 2027.',
+        cards: [
+          ['State of AI in AEC 2027', 'Who uses AI in architecture, engineering and construction, what it can do, whether it pays off, and what owners and insurers expect. 63 pages, free.', '/state-of-ai-in-aec/', 'Read the findings'],
+        ],
+      },
       {
         eyebrow: 'Compare products',
         title: 'Evaluate Propagent alongside your shortlist.',
@@ -1474,6 +1483,7 @@ const renderPressMain = (page) => {
       <div class="container press-close-inner">
         <div class="press-close-copy"><span class="mono-label">About Propagent</span><h2>The pursuit system for the built world</h2><p>${escapeHtml(page.about)}</p></div>
         <div class="press-close-actions">
+          <a href="/state-of-ai-in-aec/">State of AI in AEC 2027 report <span aria-hidden="true">&#8594;</span></a>
           <a href="/about/">About Propagent <span aria-hidden="true">&#8594;</span></a>
           <a href="${escapeHtml(page.productLink.href)}">${escapeHtml(page.productLink.label)} <span aria-hidden="true">&#8594;</span></a>
           <a href="${escapeHtml(page.contact.href)}">Media &amp; speaking inquiries <span aria-hidden="true">&#8594;</span></a>
@@ -1621,8 +1631,8 @@ function schemaFor(page) {
       '@id': `${canonical}#breadcrumb`,
       itemListElement: [
         { '@type': 'ListItem', position: 1, name: 'Propagent', item: `${SITE}/` },
-        ...(['guide', 'case', 'comparison', 'roundup'].includes(page.template) ? [{ '@type': 'ListItem', position: 2, name: 'Resources', item: `${SITE}/resources/` }] : []),
-        { '@type': 'ListItem', position: ['guide', 'case', 'comparison', 'roundup'].includes(page.template) ? 3 : 2, name: page.navLabel, item: canonical },
+        ...(['guide', 'case', 'comparison', 'roundup', 'report'].includes(page.template) ? [{ '@type': 'ListItem', position: 2, name: 'Resources', item: `${SITE}/resources/` }] : []),
+        { '@type': 'ListItem', position: ['guide', 'case', 'comparison', 'roundup', 'report'].includes(page.template) ? 3 : 2, name: page.navLabel, item: canonical },
       ],
     },
   ];
@@ -1638,6 +1648,18 @@ function schemaFor(page) {
       articleSection: 'Customer stories',
     });
     graph.find(item => item['@id'] === `${canonical}#webpage`).mainEntity = { '@id': `${canonical}#story` };
+  }
+
+  if (page.template === 'report') {
+    graph.push({
+      '@type': 'Report', '@id': `${canonical}#report`,
+      name: page.h1, headline: page.h1, description: page.description,
+      datePublished: page.datePublished, dateModified: pageDates[`/${page.slug}/`],
+      author: { '@id': `${SITE}/#org` }, publisher: { '@id': `${SITE}/#org` },
+      mainEntityOfPage: { '@id': `${canonical}#webpage` },
+      image: `${SITE}/${page.image}`, isAccessibleForFree: true, inLanguage: 'en',
+    });
+    graph.find(item => item['@id'] === `${canonical}#webpage`).mainEntity = { '@id': `${canonical}#report` };
   }
 
   if (page.template === 'comparison') {
@@ -1787,16 +1809,16 @@ function renderPage(page) {
   <meta property="og:title" content="${escapeHtml(page.title)}">
   <meta property="og:description" content="${escapeHtml(page.description)}">
   <meta property="og:url" content="${canonical}">
-  <meta property="og:image" content="${SITE}/og-image-20261228.png">
+  <meta property="og:image" content="${SITE}/${page.image || 'og-image-20261228.png'}">
   <meta name="twitter:card" content="summary_large_image">
   <meta name="twitter:title" content="${escapeHtml(page.title)}">
   <meta name="twitter:description" content="${escapeHtml(page.description)}">
-  <meta name="twitter:image" content="${SITE}/og-image-20261228.png">
+  <meta name="twitter:image" content="${SITE}/${page.image || 'og-image-20261228.png'}">
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&amp;family=JetBrains+Mono:wght@400;500;600&amp;family=Fraunces:opsz,wght@9..144,500;9..144,600&amp;display=swap" rel="stylesheet">
-  <link rel="stylesheet" href="/styles.css?v=20261231-logo">
-  <link rel="stylesheet" href="/content-pages.css?v=20261231-text">
+  <link rel="stylesheet" href="/styles.css?v=20261231-report">
+  <link rel="stylesheet" href="/content-pages.css?v=20261231-report">
   <link rel="stylesheet" href="/nav.css?v=20261231-logo">
   <script defer src="/nav.js?v=20261231"></script>
   <script type="application/ld+json">${schemaFor(page)}</script>
@@ -1804,7 +1826,7 @@ function renderPage(page) {
 <body class="content-page content-page--${escapeHtml(page.slug.replaceAll('/', '-'))}">
   <a class="content-skip" href="#main">Skip to content</a>
   ${renderTopbar(`/${page.slug}/`)}
-  ${page.slug === 'press' ? renderPressMain(page) : page.template === 'case' ? renderCaseMain(page) : ['guide', 'comparison', 'roundup'].includes(page.template) ? renderGuideMain(page) : `<main id="main">
+  ${page.slug === 'press' ? renderPressMain(page) : page.template === 'report' ? renderReportMain(page, { escapeHtml, renderFaqs, related }) : page.template === 'case' ? renderCaseMain(page) : ['guide', 'comparison', 'roundup'].includes(page.template) ? renderGuideMain(page) : `<main id="main">
     <header class="content-hero">
       <div class="container">
         <nav class="content-breadcrumb" aria-label="Breadcrumb"><a href="/">Propagent</a><span aria-hidden="true">/</span><span>${escapeHtml(page.navLabel)}</span></nav>
